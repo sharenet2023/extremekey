@@ -1,14 +1,14 @@
 {
   "enabled": true,
-  "id": "czxtrm_2027_12_26_1",
+  "id": "czxtrm_2027_12_26_59",
   "title": "Client Notice",
-  "body": "test 1\ntest 2\ntest 3",
+  "body": "Message from Admin & Dev (Sharenet):\nMerry X-Mass & HAPPY NEW YEAR mga Ka-DJ's ‼️🥳🥳\n\n💥Powerbeat PRO and EXTREME Latest Download Links💥\n\nPOWERBEAT PRO v1.6.1 👇\nhttps://www.mediafire.com/file/a9dg5r459gr4do2/PBEAT_CZPRO-v1.6.0.zip/file\n\nPOWERBEAT EXTREME v1.3.1 👇\nhttps://www.mediafire.com/file/5ymj2k0943jo6ja/PBEAT_CZEXTRM-v1.3.0.zip/file\n\n\n- - - Please Update your Powerbeat App now. - - -",
   "button_text": "Telegram",
   "url": "https://t.me/bosspatcher",
-  "button_text_2": "Messenger",
+  "button_text_2": "facebook",
   "url_2": "https://m.me/janerose.tejero.1",
   "facebook_url": "https://m.me/janerose.tejero.1",
   "telegram_url": "https://t.me/bosspatcher",
   "cancelable": false,
-  "repeat_every_launch": false
+  "repeat_every_launch": true
 }
