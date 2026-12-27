@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "id": "czxtrm_2027_12_26_1",
+  "title": "Client Notice",
+  "body": "test 1\ntest 2\ntest 3",
+  "button_text": "Telegram",
+  "url": "https://t.me/bosspatcher",
+  "button_text_2": "Messenger",
+  "url_2": "https://m.me/janerose.tejero.1",
+  "facebook_url": "https://m.me/janerose.tejero.1",
+  "telegram_url": "https://t.me/bosspatcher",
+  "cancelable": false,
+  "repeat_every_launch": false
+}
