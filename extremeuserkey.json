@@ -14,64 +14,64 @@
   "Notes": "PAID"
 },
 {
-  "device_id": "TRIAL_SLOT_02",
-  "key": "reserve",
+  "device_id": "2e5cb131b3e9795e",
+  "key": "brianreyes",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "PAID 200"
+},
+  {
+  "device_id": "6d80625e75da54ad",
+  "key": "abasolo",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "PAID 200"
+},
+{
+  "device_id": "9d0a277e67e23b49",
+  "key": "labboi",
+  "expirydate": "31-12-2024",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+  "device_id": "20eb1d829006cf8d",
+  "key": "zachvoir",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "PAID 200"
+},
+{
+  "device_id": "3e41cae054bcc029",
+  "key": "panibe",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "PAID 100 Discounted"
+},
+  {
+  "device_id": "dd2537479e659646",
+  "key": "cosahhjay",
+  "expirydate": "31-12-2024",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+{
+  "device_id": "56b3a3ae5e170cf7",
+  "key": "capuyan",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
   {
-  "device_id": "TRIAL_SLOT_03",
-  "key": "reserve",
+  "device_id": "201cd08d58bd118a",
+  "key": "wenchie",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"
 },
 {
-  "device_id": "TRIAL_SLOT_04",
-  "key": "reserve",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
-  {
-  "device_id": "TRIAL_SLOT_05",
-  "key": "reserve",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
-{
-  "device_id": "TRIAL_SLOT_06",
-  "key": "reserve",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
-  {
-  "device_id": "TRIAL_SLOT_07",
-  "key": "reserve",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
-{
-  "device_id": "TRIAL_SLOT_08",
-  "key": "reserve",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
-  {
-  "device_id": "TRIAL_SLOT_09",
-  "key": "reserve",
-  "expirydate": "31-12-2030",
-  "Allowoffline": true,
-  "Notes": "TRIAL"
-},
-{
-  "device_id": "TRIAL_SLOT_10",
-  "key": "reserve",
+  "device_id": "6c7d9cace1a86758",
+  "key": "solanoy",
   "expirydate": "31-12-2030",
   "Allowoffline": true,
   "Notes": "TRIAL"
