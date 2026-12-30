@@ -1,14 +1,14 @@
 {
-"enabled": true,
-"id": "czxtrm_2027_12_30_10",
-"title": "🔔 ​📢 Client Notice 📢 🔔",
-"body": "Message from Admin & Dev (@Bosspatcher):\nMerry X-Mass & HAPPY NEW YEAR mga Ka-DJ's ‼️🥳🥳\n\nNEW UPDATE: Mayroong BUGS ang PRO v1.7.0 at Extreme v1.4.0. Please Download and re-install nyo ang bagong Fixed version.\n📌 POWERBEAT PRO v1.7.1 👇👇\n​https://www.mediafire.com/file/gnxgi5s5fqi3fhl/PBEAT_czpro-v1.7.1_signed.zip/file\n📌 POWERBEAT EXTREME v1.4.1\nhttps://www.mediafire.com/file/1v6zm4urn2kbox1/PBEAT_czextrm-v1.4.1_signed.zip/file
-\n\n- - - Click FACEBOOK o TELEGRAM para sa code. - - -",
-"button_text": "Telegram",
-"url": "https://t.me/bosspatcher",
-"button_text_2": "facebook",
-"url_2": "https://m.me/powerbeat.dev",
-"facebook_url": "https://m.me/powerbeat.dev",
-"telegram_url": "https://t.me/bosspatcher",
-"cancelable": false,
-"repeat_every_launch": false
+  "enabled": true,
+  "id": "czxtrm_2027_12_30_10",
+  "title": "🔔 📢 Client Notice 📢 🔔",
+  "body": "Message from Admin & Dev (@Bosspatcher):\nMerry X-Mass & HAPPY NEW YEAR mga Ka-DJ's ‼️🥳🥳\n\nNEW UPDATE: Mayroong BUGS ang PRO v1.7.0 at Extreme v1.4.0. Please Download and re-install nyo ang bagong Fixed version.\n📌 POWERBEAT PRO v1.7.1 👇👇\nhttps://www.mediafire.com/file/gnxgi5s5fqi3fhl/PBEAT_czpro-v1.7.1_signed.zip/file\n📌 POWERBEAT EXTREME v1.4.1\nhttps://www.mediafire.com/file/1v6zm4urn2kbox1/PBEAT_czextrm-v1.4.1_signed.zip/file\n\n- - - Click FACEBOOK o TELEGRAM para sa code. - - -",
+  "button_text": "Telegram",
+  "url": "https://t.me/bosspatcher",
+  "button_text_2": "facebook",
+  "url_2": "https://m.me/powerbeat.dev",
+  "facebook_url": "https://m.me/powerbeat.dev",
+  "telegram_url": "https://t.me/bosspatcher",
+  "cancelable": false,
+  "repeat_every_launch": false
+}
